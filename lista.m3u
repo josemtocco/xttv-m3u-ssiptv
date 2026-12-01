@@ -101,6 +101,8 @@ https://stm28.xcast.com.br:11582/stream?xttv.com.br
 https://painel.sintonizar.tv.br/stream/sociedadeaudio/stream
 #EXTINF:-1 tvg-id="canal-start" tvg-name="Canal START" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a3cd1659-7cc4-4dc6-ad3c-53cb5bc9fe68.png" group-title="Jovem",Canal START
 https://srv5.zcast.com.br/canalstart/canalstart/playlist.m3u8
+#EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/871a6d14-1474-442b-8f76-14cdb0538488.png" group-title="Jovem",Comedy Central
+https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="comedy-central-webtv" tvg-name="Comedy Central WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/871a6d14-1474-442b-8f76-14cdb0538488.png" group-title="Jovem",Comedy Central WebTV
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/12e78881-bab9-46ef-81e2-da255c2db2f8.png" group-title="Jovem",Nick WebTV
