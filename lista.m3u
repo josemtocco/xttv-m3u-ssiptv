@@ -103,8 +103,6 @@ https://painel.sintonizar.tv.br/stream/sociedadeaudio/stream
 https://srv5.zcast.com.br/canalstart/canalstart/playlist.m3u8
 #EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/871a6d14-1474-442b-8f76-14cdb0538488.png" group-title="Jovem",Comedy Central
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-id="comedy-central-webtv" tvg-name="Comedy Central WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/871a6d14-1474-442b-8f76-14cdb0538488.png" group-title="Jovem",Comedy Central WebTV
-https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 #EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/12e78881-bab9-46ef-81e2-da255c2db2f8.png" group-title="Jovem",Nick WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-98-98-3-fm" tvg-name="Rede 98 - 98,3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/103f597f-0ed1-4435-9a6a-d8e41b489acf.png" group-title="Jovem",Rede 98 - 98,3 FM
@@ -297,8 +295,6 @@ https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8
 https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="rede-metr-pole" tvg-name="Rede Metrópole" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/fd1b7b4d-9e6a-4b13-9d0c-4da4ff56d945.webp" group-title="Variedades",Rede Metrópole
 https://isaocorp.cloudecast.com/metropole/index.m3u8
-#EXTINF:-1 tvg-id="rede-novelas-de-televis-o" tvg-name="Rede Novelas De Televisão" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/067bb213-e507-4107-9215-ec1a6408e884.png" group-title="Variedades",Rede Novelas De Televisão
-https://stmv7.voxtvhd.com.br/lucas3274/lucas3274/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-spi" tvg-name="Rede SPi" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b99c872a-95cb-4648-9fd2-8004e90e1a16.webp" group-title="Variedades",Rede SPi
 https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-vivax-tv" tvg-name="Rede Vivax TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3a7b9d68-038a-4ced-9d8e-8edb1b3a71c1.webp" group-title="Variedades",Rede Vivax TV
