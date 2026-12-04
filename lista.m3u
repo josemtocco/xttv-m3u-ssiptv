@@ -311,6 +311,8 @@ https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="sbc" tvg-name="SBC" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c23657e3-6f7f-42bd-9430-332ed07d2353.png" group-title="Variedades",SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
+#EXTINF:-1 tvg-id="star-7-channel" tvg-name="Star 7 channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/83dfcc82-cf73-4c8f-a768-1817b6e95e49.webp" group-title="Variedades",Star 7 channel
+https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1109261639.m3u8
 #EXTINF:-1 tvg-id="tv-alian-a" tvg-name="TV Aliança" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8c92ef33-87f3-421b-9001-b54fa6a9d1a9.webp" group-title="Variedades",TV Aliança
 https://video08.logicahost.com.br/alianca/alianca/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-car" tvg-name="TV CAR" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8a6b3303-969f-4141-be6f-e16370bca1a9.webp" group-title="Variedades",TV CAR
@@ -335,8 +337,6 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15538/playlist/playlist.m3u8
 https://stmv1.srvif.com/tvmontana/tvmontana/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-paradise" tvg-name="TV Paradise" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a468840e-2f63-442e-8bda-7432f6d11cd8.webp" group-title="Variedades",TV Paradise
 https://stmv5.samcast.com.br/marcos3057/marcos3057/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-singular" tvg-name="Tv Singular" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/9205aa0e-165b-49b4-8dbb-fdfffc44e833.webp" group-title="Variedades",Tv Singular
-https://stmv3.srvsh.com.br/danielsantos1659/danielsantos1659/chunklist_w1641089829.m3u8
 #EXTINF:-1 tvg-id="tv-tudo" tvg-name="TV TUDO" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/2f6c1b27-b2e3-40f9-96ee-db7757c56047.webp" group-title="Variedades",TV TUDO
 https://tv02.zas.media:1936/tvtudo/tvtudo/playlist.m3u8
 #EXTINF:-1 tvg-id="vtr-channel" tvg-name="VTR Channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/87fed7f4-ffb5-4927-a206-c7e6386fa984.webp" group-title="Variedades",VTR Channel
