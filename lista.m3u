@@ -269,12 +269,14 @@ https://stmv7.voxtvhd.com.br/liberdadebetel/liberdadebetel/playlist.m3u8
 https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sonora" tvg-name="TV Sonora" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/bb2a0b36-8925-4c3d-b4cd-bed8351de755.png" group-title="Religioso",TV Sonora
 https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8
-#EXTINF:-1 tvg-id="boomerang-web-tv" tvg-name="Boomerang Web TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/fdb390fc-d48b-4a19-be8f-f5730805ba58.webp" group-title="Séries",Boomerang Web TV
+#EXTINF:-1 tvg-id="boomerang-web-tv" tvg-name="Boomerang Web TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4b099558-0f91-4ab4-b5ef-54ab4c5febaa.jpg" group-title="Séries",Boomerang Web TV
 https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-classic" tvg-name="Rede Classic" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1278834a-6215-467c-adba-18fd7a09a83d.png" group-title="Séries",Rede Classic
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="maisum" tvg-name="+MaisUm" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/69f45c3a-c243-44b1-87de-352ec5f8674f.png" group-title="Variedades",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
+#EXTINF:-1 tvg-id="7tv-brasil" tvg-name="7TV Brasil" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/fdc7fef8-902e-44c9-8127-db779b81fd93.webp" group-title="Variedades",7TV Brasil
+https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1109261639.m3u8
 #EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cbee899a-25dc-42e3-b50c-60fc86687e5a.webp" group-title="Variedades",Adesso TV
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="alpha-channel" tvg-name="Alpha Channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c9720bbe-3dba-4651-9c94-9055100ec7e9.webp" group-title="Variedades",Alpha Channel
