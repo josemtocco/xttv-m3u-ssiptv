@@ -271,8 +271,6 @@ https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8
 #EXTINF:-1 tvg-id="boomerang-web-tv" tvg-name="Boomerang Web TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4b099558-0f91-4ab4-b5ef-54ab4c5febaa.jpg" group-title="Séries",Boomerang Web TV
 https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8
-#EXTINF:-1 tvg-id="rede-classic" tvg-name="Rede Classic" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1278834a-6215-467c-adba-18fd7a09a83d.png" group-title="Séries",Rede Classic
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="tooncast-webtv" tvg-name="ToonCast WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5c32d5fd-440f-4b5c-8010-bde1171bb0e0.png" group-title="Séries",ToonCast WebTV
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="maisum" tvg-name="+MaisUm" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/69f45c3a-c243-44b1-87de-352ec5f8674f.png" group-title="Variedades",+MaisUm
