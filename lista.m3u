@@ -71,6 +71,8 @@ https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
 https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 #EXTINF:-1 tvg-id="miami-vice-e-convidados" tvg-name="Miami Vice e Convidados" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cd36a21b-27cf-4f76-bfab-7b6641bd849d.webp" group-title="Filmes",Miami Vice e Convidados
 https://video05.logicahost.com.br/miamivice/miamivice/playlist.m3u8
+#EXTINF:-1 tvg-id="reviva-tv" tvg-name="Reviva TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/47cef88a-976f-4482-9266-44b9ba849014.png" group-title="Filmes",Reviva TV
+https://stmv.webtvninjas.com.br/webtvni1/webtvni1/playlist.m3u8
 #EXTINF:-1 tvg-id="s-ries-classic" tvg-name="Séries Classic" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/9908946d-8c9d-453e-ab57-77d84f0436fe.webp" group-title="Filmes",Séries Classic
 https://video10.logicahost.com.br/serieclassic/serieclassic/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-channel" tvg-name="TV Channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8d46766d-598d-4829-b894-672ff55a265d.png" group-title="Filmes",TV Channel
@@ -119,6 +121,8 @@ https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
 #EXTINF:-1 tvg-id="interativa-tv" tvg-name="Interativa TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1ea80c2a-8eac-4fa5-8058-c53bbe47898f.png" group-title="Música",Interativa TV
 https://video11.logicahost.com.br/interativafm01/interativafm01/playlist.m3u8
+#EXTINF:-1 tvg-id="jkfm" tvg-name="JKFM+" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e7e162fd-48c5-4af2-a8b3-0ebc53e90861.png" group-title="Música",JKFM+
+https://srv1.zcast.com.br/jkfm/jkfm/playlist.m3u8
 #EXTINF:-1 tvg-id="jkfm" tvg-name="JKFM+" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e7e162fd-48c5-4af2-a8b3-0ebc53e90861.png" group-title="Música",JKFM+
 https://stmv2.srvif.com/jkfm5/jkfm5/playlist.m3u8
 #EXTINF:-1 tvg-id="lamore-rock-show" tvg-name="Lamore Rock Show" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/0cb337d8-e0b8-4201-873e-267bd5009ec9.png" group-title="Música",Lamore Rock Show
@@ -193,6 +197,8 @@ https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 https://br5093.streamingdevideo.com.br/bstv/bstv/playlist.m3u8
 #EXTINF:-1 tvg-id="istv" tvg-name="ISTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/29690c9d-115a-4056-9a5a-34cd3c673cc0.png" group-title="Regional",ISTV
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
+#EXTINF:-1 tvg-id="masper-tv" tvg-name="MASPER TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/888bebb0-b05a-4604-b418-648d36ca87ef.webp" group-title="Regional",MASPER TV
+https://tv02.zas.media:1936/masper/masper/playlist.m3u8
 #EXTINF:-1 tvg-id="ngt" tvg-name="NGT" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/dbf0c632-c996-4dca-afd2-1cc3491d8b7b.png" group-title="Regional",NGT
 https://isaocorp.cloudecast.com/ngt/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="rede-brasil" tvg-name="Rede Brasil" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/0b926d89-e726-4f02-8c65-8fe5df0bef46.png" group-title="Regional",Rede Brasil
@@ -365,5 +371,7 @@ https://stmv3.voxtvhd.com.br/tves14edson/tves14edson/playlist.m3u8
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sol" tvg-name="TV Sol" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c67f4bbf-2271-4dd1-af4d-8d4557a46f5e.png" group-title="WebTV",TV Sol
 https://video05.logicahost.com.br/tvsol/tvsol/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8d8bb6df-8456-4bc8-a902-2c665080c070.png" group-title="WebTV",TV Sonata
+https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 #EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8d8bb6df-8456-4bc8-a902-2c665080c070.png" group-title="WebTV",TV Sonata
 https://video04.logicahost.com.br/isonata/isonata/playlist.m3u8
