@@ -63,8 +63,12 @@ https://srv2.zcast.com.br/erick8105/erick8105/playlist.m3u8
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF:-1 tvg-id="cine-cat-strofe" tvg-name="Cine Catástrofe" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e7cd1ae5-13eb-4008-b2e1-e3c116e47999.webp" group-title="Filmes",Cine Catástrofe
 https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
+#EXTINF:-1 tvg-id="cineplay" tvg-name="CinePlay" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/098fef54-2b94-42e2-a994-d4fa971eafa1.webp" group-title="Filmes",CinePlay
+https://painel.cineplaytv.help/live/live.m3u8
 #EXTINF:-1 tvg-id="j-viu-tv" tvg-name="Já Viu TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3e4c6492-9643-47d7-b03a-176e18c40e72.png" group-title="Filmes",Já Viu TV
 https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
+#EXTINF:-1 tvg-id="la-tv" tvg-name="LA TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/94631df2-7f5c-4b5f-a79d-215f0047cae7.webp" group-title="Filmes",LA TV
+https://video11.logicahost.com.br/latv/latv/playlist.m3u8
 #EXTINF:-1 tvg-id="la-tv" tvg-name="LA TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/94631df2-7f5c-4b5f-a79d-215f0047cae7.webp" group-title="Filmes",LA TV
 https://stmv1.video.brstream.com.br/lucas6533/lucas6533/playlist.m3u8
 #EXTINF:-1 tvg-id="mega-one-tv" tvg-name="MEGA ONE TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/88bb07ee-edc4-4f09-9376-bf9d16a09eab.png" group-title="Filmes",MEGA ONE TV
