@@ -35,8 +35,6 @@ https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
 https://gazetafmsite.crossradio.com.br:19878/stream/1
 #EXTINF:-1 tvg-id="r-dio-fm-93-93-fm" tvg-name="Rádio FM 93 - 93 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4c6612c2-1c22-44d7-a350-4f63e350a54e.png" group-title="Eclética",Rádio FM 93 - 93 FM
 https://jvcs2dtro0.zoeweb.tv/fm93/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="r-dio-fm-93-93-fm" tvg-name="Rádio FM 93 - 93 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4c6612c2-1c22-44d7-a350-4f63e350a54e.png" group-title="Eclética",Rádio FM 93 - 93 FM
-https://jvcs2dtro0.zoeweb.tv/fm93/stream/chunklist_w972447593.m3u8
 #EXTINF:-1 tvg-id="fonte-tv" tvg-name="FONTE TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b746b0c7-9a7c-4beb-855c-dadacceb189d.png" group-title="Educativa",FONTE TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5aed954d-49ec-4713-969e-5e4672112bfe.png" group-title="Educativa",Rede Minas
