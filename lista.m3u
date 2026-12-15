@@ -2,6 +2,8 @@
 #EXTINF:-1 tvg-id="brks-tv" tvg-name="BRKS TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8659115e-9950-4df0-965c-59b5876fca39.webp" group-title="Animes",BRKS TV
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-id="rbtw-tv" tvg-name="RBTW TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/efa6f70c-bd7d-4bc1-90b0-f0f46f13a8ec.webp" group-title="Animes",RBTW TV
+https://live.tvin.tv.br/hls/stream.m3u8
+#EXTINF:-1 tvg-id="rbtw-tv" tvg-name="RBTW TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/efa6f70c-bd7d-4bc1-90b0-f0f46f13a8ec.webp" group-title="Animes",RBTW TV
 https://video01.logicahost.com.br/rbtwtv/rbtwtv/playlist.m3u8
 #EXTINF:-1 tvg-id="tvnilcera" tvg-name="TvNilcera" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/15237629-508f-42fc-90f8-f0e07287ef4e.png" group-title="Animes",TvNilcera
 https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
