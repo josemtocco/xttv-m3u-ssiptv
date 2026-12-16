@@ -3,8 +3,6 @@
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTINF:-1 tvg-id="rbtw-tv" tvg-name="RBTW TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/efa6f70c-bd7d-4bc1-90b0-f0f46f13a8ec.webp" group-title="Animes",RBTW TV
 https://live.tvin.tv.br/hls/stream.m3u8
-#EXTINF:-1 tvg-id="rbtw-tv" tvg-name="RBTW TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/efa6f70c-bd7d-4bc1-90b0-f0f46f13a8ec.webp" group-title="Animes",RBTW TV
-https://video01.logicahost.com.br/rbtwtv/rbtwtv/playlist.m3u8
 #EXTINF:-1 tvg-id="tvnilcera" tvg-name="TvNilcera" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/15237629-508f-42fc-90f8-f0e07287ef4e.png" group-title="Animes",TvNilcera
 https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8
 #EXTINF:-1 tvg-id="wording-de-televis-o" tvg-name="Wording de Televisão" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ca174535-55b8-45b1-a223-7e0b85bc50b1.png" group-title="Animes",Wording de Televisão
@@ -69,8 +67,6 @@ https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
 https://painel.cineplaytv.help/live/live.m3u8
 #EXTINF:-1 tvg-id="j-viu-tv" tvg-name="Já Viu TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3e4c6492-9643-47d7-b03a-176e18c40e72.png" group-title="Filmes",Já Viu TV
 https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
-#EXTINF:-1 tvg-id="la-tv" tvg-name="LA TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/94631df2-7f5c-4b5f-a79d-215f0047cae7.webp" group-title="Filmes",LA TV
-https://video11.logicahost.com.br/latv/latv/playlist.m3u8
 #EXTINF:-1 tvg-id="mega-one-tv" tvg-name="MEGA ONE TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/88bb07ee-edc4-4f09-9376-bf9d16a09eab.png" group-title="Filmes",MEGA ONE TV
 https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 #EXTINF:-1 tvg-id="miami-vice-e-convidados" tvg-name="Miami Vice e Convidados" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cd36a21b-27cf-4f76-bfab-7b6641bd849d.webp" group-title="Filmes",Miami Vice e Convidados
@@ -111,7 +107,7 @@ https://painel.sintonizar.tv.br/stream/sociedadeaudio/stream
 https://srv5.zcast.com.br/canalstart/canalstart/playlist.m3u8
 #EXTINF:-1 tvg-id="comedy-central" tvg-name="Comedy Central" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/871a6d14-1474-442b-8f76-14cdb0538488.png" group-title="Jovem",Comedy Central
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
-#EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/12e78881-bab9-46ef-81e2-da255c2db2f8.png" group-title="Jovem",Nick WebTV
+#EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/92211fba-e7f8-499c-9b06-32639f673e36.webp" group-title="Jovem",Nick WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-98-98-3-fm" tvg-name="Rede 98 - 98,3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/103f597f-0ed1-4435-9a6a-d8e41b489acf.png" group-title="Jovem",Rede 98 - 98,3 FM
 https://9554.brasilstream.com.br/stream?nocache=1751553969970
@@ -119,6 +115,8 @@ https://9554.brasilstream.com.br/stream?nocache=1751553969970
 https://radioamc.com.br/stream/amc
 #EXTINF:-1 tvg-id="r-dio-amc" tvg-name="Rádio AMC+" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/23a4e010-ecc5-45cf-85b5-387077d710f2.png" group-title="Jovem",Rádio AMC+
 https://radioamc.com.br/stream/amcplus
+#EXTINF:-1 tvg-id="tooncast-webtv" tvg-name="Tooncast WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c27f9998-5305-4914-995e-7acb969627f7.png" group-title="Jovem",Tooncast WebTV
+https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
 #EXTINF:-1 tvg-id="tooncast-webtv" tvg-name="Tooncast WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c27f9998-5305-4914-995e-7acb969627f7.png" group-title="Jovem",Tooncast WebTV
 https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="plous-tv" tvg-name="PLOUS TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a98d8b8f-35db-4515-b7e6-15853c912644.webp" group-title="LifeStyle",PLOUS TV
