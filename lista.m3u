@@ -29,6 +29,8 @@ https://video08.logicahost.com.br/kanucatv/kanucatv/playlist.m3u8
 https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-jovem-total" tvg-name="TV Jovem Total" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cf92565e-aa3c-47cc-979b-6196160ae318.png" group-title="Desenhos",TV Jovem Total
 https://stmv1.liveplushd.com.br/jovemtotaltv/jovemtotaltv/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-n" tvg-name="CANAL N" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3fbc8ab6-bcb1-4258-9147-8b40d7163133.webp" group-title="Documentários",CANAL N
+https://stmv.webtvninjas.com.br/canaln5188/canaln5188/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-hist-ria" tvg-name="TV História" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3d7522e1-881a-4777-9886-bb77cc49a8f5.webp" group-title="Documentários",TV História
 https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
 #EXTINF:-1 tvg-id="gazeta-fm-88-1-fm" tvg-name="Gazeta FM - 88,1 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/d89961dc-4b1e-47fe-807b-d1f9cdb45608.png" group-title="Eclética",Gazeta FM - 88,1 FM
@@ -117,8 +119,6 @@ https://radioamc.com.br/stream/amc
 https://radioamc.com.br/stream/amcplus
 #EXTINF:-1 tvg-id="tooncast-webtv" tvg-name="Tooncast WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c27f9998-5305-4914-995e-7acb969627f7.png" group-title="Jovem",Tooncast WebTV
 https://srv2.zcast.com.br/guilherme3439/guilherme3439/playlist.m3u8
-#EXTINF:-1 tvg-id="tooncast-webtv" tvg-name="Tooncast WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c27f9998-5305-4914-995e-7acb969627f7.png" group-title="Jovem",Tooncast WebTV
-https://stmv7.voxtvhd.com.br/fabio4925/fabio4925/playlist.m3u8
 #EXTINF:-1 tvg-id="plous-tv" tvg-name="PLOUS TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a98d8b8f-35db-4515-b7e6-15853c912644.webp" group-title="LifeStyle",PLOUS TV
 https://vcp.myplaytv.com/glowtv/glowtv/playlist.m3u8
 #EXTINF:-1 tvg-id="interativa-tv" tvg-name="Interativa TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1ea80c2a-8eac-4fa5-8058-c53bbe47898f.png" group-title="Música",Interativa TV
