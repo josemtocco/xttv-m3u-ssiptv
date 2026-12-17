@@ -267,12 +267,12 @@ https://isaocorp.cloudecast.com/alphachannel/index.m3u8
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTU0MDA2NiwibmJmIjoxNzk1NTQwMDY2LCJleHAiOjE3OTgxMzIwNjYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.S81YovxWf97ldFHK2HGU_hf5a37lXjBrPpcOShywnes&uid=a2814816-257a-4857-b465-372de3061b5b
 #EXTINF:-1 tvg-id="bem-tv" tvg-name="Bem+ TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ee68bf4e-af00-4515-9b5e-9b0a76b91310.png" group-title="Variedades",Bem+ TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
-#EXTINF:-1 tvg-id="clouding-tv" tvg-name="Clouding TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/f8005e9e-7c4a-4760-b741-281d92078c26.png" group-title="Variedades",Clouding TV
-https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="iju-play" tvg-name="IJUÍ PLAY" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1645b1a8-86e6-4dac-86d1-80cc6112a871.webp" group-title="Variedades",IJUÍ PLAY
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/dbfade5a-4d45-42fe-ae8f-727ae30ac514.png" group-title="Variedades",Ldnews TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
+#EXTINF:-1 tvg-id="maxx-tv" tvg-name="Maxx tv" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1bfab10c-7fae-4c93-a185-022ca16024b2.webp" group-title="Variedades",Maxx tv
+https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1109261639.m3u8
 #EXTINF:-1 tvg-id="mverso-televis-o" tvg-name="MVERSO TELEVISÃO" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e5d00b1e-4787-48d4-8b86-e9dd05a0aa52.webp" group-title="Variedades",MVERSO TELEVISÃO
 https://stv1.voxbr.com.br/gustavo10575/gustavo10575/playlist.m3u8
 #EXTINF:-1 tvg-id="nbx-tv" tvg-name="NBX TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5eecbc00-6103-4063-beb1-42163f35860e.png" group-title="Variedades",NBX TV
@@ -335,6 +335,8 @@ https://stream.ichibansys.com:3764/hybrid/play.m3u8
 https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 #EXTINF:-1 tvg-id="tes-s-o-lu-s" tvg-name="TES - São Luís" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/f1b8f7ad-8b64-4757-afaa-ac6503970445.webp" group-title="WebTV",TES - São Luís
 https://stmv3.voxtvhd.com.br/tves14edson/tves14edson/playlist.m3u8
+#EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e55c1d33-ee7c-4d31-903f-bbec1ff6bcf7.png" group-title="WebTV",TV Aracati
+https://livedata.xttv.com.br/live/17f991e9-e841-4aed-bce6-e4b53969d117/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e55c1d33-ee7c-4d31-903f-bbec1ff6bcf7.png" group-title="WebTV",TV Aracati
 https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sol" tvg-name="TV Sol" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c67f4bbf-2271-4dd1-af4d-8d4557a46f5e.png" group-title="WebTV",TV Sol
