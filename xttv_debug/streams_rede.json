@@ -6,13 +6,25 @@
     "content_type": "application/vnd.apple.mpegurl"
   },
   {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index210164.ts",
+    "url": "https://www.latinasat.com.br/hls/live/stream/index217322.ts",
     "status": 200,
     "type": "response",
     "content_type": "video/mp2t"
   },
   {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index210164.ts",
+    "url": "https://www.latinasat.com.br/hls/live/stream/index217322.ts",
+    "status": 200,
+    "type": "response",
+    "content_type": "video/mp2t"
+  },
+  {
+    "url": "https://www.latinasat.com.br/hls/live/stream/index217322.ts",
+    "status": 200,
+    "type": "response",
+    "content_type": "video/mp2t"
+  },
+  {
+    "url": "https://www.latinasat.com.br/hls/live/stream/index217322.ts",
     "status": 200,
     "type": "response",
     "content_type": "video/mp2t"
