@@ -83,8 +83,6 @@ https://tvchannel.tvr.ovh/video28392/video28392/playlist.m3u8
 https://stmv3.voxtvhd.com.br/jshdtv/jshdtv/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-latinasat" tvg-name="TV LatinaSat" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c23df1c1-b376-44b6-9489-78af42b41f74.webp" group-title="Filmes",TV LatinaSat
 https://www.latinasat.com.br/hls/live/stream/index.m3u8
-#EXTINF:-1 tvg-id="tv-nova-juarez" tvg-name="TV Nova Juarez" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1c8ae61c-594a-40d4-adf7-df77f84f9e73.png" group-title="Filmes",TV Nova Juarez
-https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
 #EXTINF:-1 tvg-id="r-dio-hits-106-9-fm" tvg-name="Rádio Hits - 106,9 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1753587068932-hits-logo-2025-.webp" group-title="Flashback",Rádio Hits - 106,9 FM
 https://wz7.servidoresbrasil.com:9984/stream?xttv.com.br
 #EXTINF:-1 tvg-id="r-dio-caxias-93-5-fm" tvg-name="Rádio Caxias - 93,5 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3c1adfc5-0456-4ca0-9a19-3fb858831d0f.png" group-title="Futebol",Rádio Caxias - 93,5 FM
@@ -175,6 +173,8 @@ https://aovivo.maissbt.com/channel_720.m3u8
 https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8
 #EXTINF:-1 tvg-id="jovem-pan-bh-99-1-fm" tvg-name="Jovem Pan BH - 99,1 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4da53f4b-ac0f-42a9-9803-effe72c66466.png" group-title="Pop",Jovem Pan BH - 99,1 FM
 https://8062.brasilstream.com.br//stream?origem=xttv.com.br
+#EXTINF:-1 tvg-id="yeeaah-fm" tvg-name="YEEAAH FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/58de627c-0e69-4278-98c3-68765b43ece5.png" group-title="Pop",YEEAAH FM
+https://server09.srvsh.com.br:8828/playlist.m3u8
 #EXTINF:-1 tvg-id="interativa-94-9-fm" tvg-name="Interativa - 94,9 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ca88fb3f-dedf-4571-a1fe-886763d52de3.png" group-title="Pop Rock",Interativa - 94,9 FM
 https://radio.saopaulo01.com.br:10766/stream?xttv.com.br
 #EXTINF:-1 tvg-id="radio-deolam-fm" tvg-name="Radio Deolam FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/6452bb1f-4442-4740-8865-01dd20eb4579.png" group-title="Popular",Radio Deolam FM
@@ -289,8 +289,6 @@ https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="sbc" tvg-name="SBC" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c23657e3-6f7f-42bd-9430-332ed07d2353.png" group-title="Variedades",SBC
 https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
-#EXTINF:-1 tvg-id="star-7-channel" tvg-name="Star 7 channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/83dfcc82-cf73-4c8f-a768-1817b6e95e49.webp" group-title="Variedades",Star 7 channel
-https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1109261639.m3u8
 #EXTINF:-1 tvg-id="tv-alian-a" tvg-name="TV Aliança" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8c92ef33-87f3-421b-9001-b54fa6a9d1a9.webp" group-title="Variedades",TV Aliança
 https://video08.logicahost.com.br/alianca/alianca/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-car" tvg-name="TV CAR" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8a6b3303-969f-4141-be6f-e16370bca1a9.webp" group-title="Variedades",TV CAR
@@ -337,8 +335,6 @@ https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
 https://stmv3.voxtvhd.com.br/tves14edson/tves14edson/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e55c1d33-ee7c-4d31-903f-bbec1ff6bcf7.png" group-title="WebTV",TV Aracati
 https://livedata.xttv.com.br/live/17f991e9-e841-4aed-bce6-e4b53969d117/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-aracati" tvg-name="TV Aracati" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e55c1d33-ee7c-4d31-903f-bbec1ff6bcf7.png" group-title="WebTV",TV Aracati
-https://video04.logicahost.com.br/tvaracati/tvaracati/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sol" tvg-name="TV Sol" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c67f4bbf-2271-4dd1-af4d-8d4557a46f5e.png" group-title="WebTV",TV Sol
 https://video05.logicahost.com.br/tvsol/tvsol/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sonata" tvg-name="TV Sonata" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8d8bb6df-8456-4bc8-a902-2c665080c070.png" group-title="WebTV",TV Sonata
