@@ -1,32 +1,8 @@
 [
   {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index.m3u8",
+    "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
     "status": 200,
     "type": "response",
     "content_type": "application/vnd.apple.mpegurl"
-  },
-  {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index228654.ts",
-    "status": 200,
-    "type": "response",
-    "content_type": "video/mp2t"
-  },
-  {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index228654.ts",
-    "status": 200,
-    "type": "response",
-    "content_type": "video/mp2t"
-  },
-  {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index228654.ts",
-    "status": 200,
-    "type": "response",
-    "content_type": "video/mp2t"
-  },
-  {
-    "url": "https://www.latinasat.com.br/hls/live/stream/index228654.ts",
-    "status": 200,
-    "type": "response",
-    "content_type": "video/mp2t"
   }
 ]
