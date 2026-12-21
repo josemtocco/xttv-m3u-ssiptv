@@ -37,8 +37,6 @@ https://video10.logicahost.com.br/tvhistoria/tvhistoria/playlist.m3u8
 https://gazetafmsite.crossradio.com.br:19878/stream/1
 #EXTINF:-1 tvg-id="r-dio-fm-93-93-fm" tvg-name="Rádio FM 93 - 93 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4c6612c2-1c22-44d7-a350-4f63e350a54e.png" group-title="Eclética",Rádio FM 93 - 93 FM
 https://jvcs2dtro0.zoeweb.tv/fm93/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="fonte-tv" tvg-name="FONTE TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b746b0c7-9a7c-4beb-855c-dadacceb189d.png" group-title="Educativa",FONTE TV
-https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="rede-minas" tvg-name="Rede Minas" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5aed954d-49ec-4713-969e-5e4672112bfe.png" group-title="Educativa",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_w376889350_b2771072.m3u8
 #EXTINF:-1 tvg-id="tv-cultura" tvg-name="TV Cultura" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1752173824932-836px-Cultura_logo_2010.webp" group-title="Educativa",TV Cultura
@@ -59,8 +57,6 @@ https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 https://8923.brasilstream.com.br/stream?origem=site-xttv.com.br
 #EXTINF:-1 tvg-id="verdinha-92-5-fm" tvg-name="Verdinha - 92,5 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1755264906950-verdinha.webp" group-title="Esportes",Verdinha - 92,5 FM
 https://5a1c76baf08c0.streamlock.net/z18-live/stream/chunklist.m3u8
-#EXTINF:-1 tvg-id="fonte-92-3-fm" tvg-name="FONTE - 92.3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/963139c7-014a-4bc3-833c-c6f4122225ce.png" group-title="Evangélico",FONTE - 92.3 FM
-https://srv2.zcast.com.br/erick8105/erick8105/playlist.m3u8
 #EXTINF:-1 tvg-id="caravana-play" tvg-name="Caravana Play" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/d8c6cdf4-6508-43f7-b725-378debce511c.png" group-title="Filmes",Caravana Play
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
 #EXTINF:-1 tvg-id="cine-cat-strofe" tvg-name="Cine Catástrofe" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e7cd1ae5-13eb-4008-b2e1-e3c116e47999.webp" group-title="Filmes",Cine Catástrofe
@@ -111,6 +107,8 @@ https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-98-98-3-fm" tvg-name="Rede 98 - 98,3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/103f597f-0ed1-4435-9a6a-d8e41b489acf.png" group-title="Jovem",Rede 98 - 98,3 FM
 https://9554.brasilstream.com.br/stream?nocache=1751553969970
+#EXTINF:-1 tvg-id="rede-sbc" tvg-name="REDE SBC" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/bd6ad46e-73f8-4486-9c89-16adaf41705d.jpg" group-title="Jovem",REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
 #EXTINF:-1 tvg-id="r-dio-amc" tvg-name="Rádio AMC" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/f9b8e8ee-192f-44e6-9527-b6cd443fea5b.png" group-title="Jovem",Rádio AMC
 https://radioamc.com.br/stream/amc
 #EXTINF:-1 tvg-id="r-dio-amc" tvg-name="Rádio AMC+" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/23a4e010-ecc5-45cf-85b5-387077d710f2.png" group-title="Jovem",Rádio AMC+
