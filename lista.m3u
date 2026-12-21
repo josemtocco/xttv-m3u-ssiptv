@@ -283,6 +283,8 @@ https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
 https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-vivax-tv" tvg-name="Rede Vivax TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3a7b9d68-038a-4ced-9d8e-8edb1b3a71c1.webp" group-title="Variedades",Rede Vivax TV
 https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
+#EXTINF:-1 tvg-id="redetv-es" tvg-name="RedeTV ES" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1753585155392-Logotipo_da_RedeTV.webp" group-title="Variedades",RedeTV ES
+https://stream.esemrede.com.br/live/redetves.m3u8
 #EXTINF:-1 tvg-id="redetv-paran" tvg-name="RedeTV Paraná" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/10f9aac6-dfcd-4181-9d4b-619cab6ee374.webp" group-title="Variedades",RedeTV Paraná
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-id="rtp1" tvg-name="RTP1" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/19cc299f-a356-4d66-ae7e-28da401f4ac9.webp" group-title="Variedades",RTP1
