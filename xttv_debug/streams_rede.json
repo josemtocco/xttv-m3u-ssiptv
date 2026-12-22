@@ -1,8 +1,14 @@
 [
   {
-    "url": "https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8",
+    "url": "https://awtv.nuvemplay.live/hls/stream.m3u8",
     "status": 200,
     "type": "response",
     "content_type": "application/vnd.apple.mpegurl"
+  },
+  {
+    "url": "https://awtv.nuvemplay.live/hls/stream-250567.ts",
+    "status": 200,
+    "type": "response",
+    "content_type": "video/mp2t"
   }
 ]
