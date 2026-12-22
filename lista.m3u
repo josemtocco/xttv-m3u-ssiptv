@@ -251,8 +251,6 @@ https://stmv6.voxtvhd.com.br/j1casa/j1casa/playlist.m3u8
 https://stmv7.voxtvhd.com.br/liberdadebetel/liberdadebetel/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-sonora" tvg-name="TV SONORA" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1208eaf4-57a8-4cdf-99f3-84d445f7c52c.webp" group-title="Religioso",TV SONORA
 https://video11.logicahost.com.br/tvsonora/tvsonora/playlist.m3u8
-#EXTINF:-1 tvg-id="tv-sonora" tvg-name="TV Sonora" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/bb2a0b36-8925-4c3d-b4cd-bed8351de755.png" group-title="Religioso",TV Sonora
-https://video01.brascast.com/xavier4499/xavier4499/playlist.m3u8
 #EXTINF:-1 tvg-id="canal-s" tvg-name="CANAL S+" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/6d76514a-dc1d-4acc-acdf-81fb248d9d6c.webp" group-title="Séries",CANAL S+
 https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-classico" tvg-name="Rede Classico" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/727dc176-ebd6-4b81-8dbd-833d2a68f632.png" group-title="Séries",Rede Classico
