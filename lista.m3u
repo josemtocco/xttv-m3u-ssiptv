@@ -89,6 +89,8 @@ https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
 https://srv3.zcast.com.br/yeeaahdois/yeeaahdois/playlist.m3u8
 #EXTINF:-1 tvg-id="tv-c-mara" tvg-name="TV Câmara" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e3e0ac86-8f91-411c-995a-ccf35a5a5fd9.webp" group-title="Governamental",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="distrito-comedia" tvg-name="Distrito Comedia" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/33a46e44-ed86-4ef7-8d2b-e74d5e3c8f64.png" group-title="Humor",Distrito Comedia
+https://streaming.onnethn.com/DISTRITO_COMEDIA_HD/playlist.m3u8
 #EXTINF:-1 tvg-id="antena-1-94-7-fm" tvg-name="Antena 1 - 94,7 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/35ecc8f1-8f2c-42e3-8b13-1aa34983c8bd.png" group-title="Internacional",Antena 1 - 94,7 FM
 https://antenaone.crossradio.com.br/stream/1?1751387427428
 #EXTINF:-1 tvg-id="bandeirantes-86-3-fm" tvg-name="Bandeirantes - 86,3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/220a812f-4f07-4545-92fa-faad98335a63.png" group-title="Jornalismo",Bandeirantes - 86,3 FM
@@ -127,6 +129,8 @@ https://samsunguk-lightning-now80s-samsunguk-n908q.amagi.tv/playlist/samsunguk-l
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-rakutengb/playlist.m3u8
 #EXTINF:-1 tvg-id="o-sert-o-not-cia" tvg-name="O Sertão é Notícia" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/7cc862a9-50e1-44fb-990d-3499944c989e.png" group-title="Música",O Sertão é Notícia
 https://srv3.zcast.com.br/comunicacao7839/comunicacao7839/playlist.m3u8
+#EXTINF:-1 tvg-id="rfptv" tvg-name="RFPtv" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c1bf396e-bd38-41c3-8ec7-384e6871116f.png" group-title="Música",RFPtv
+https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
 #EXTINF:-1 tvg-id="top-tv" tvg-name="Top TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/07a785c9-f4d8-490e-bae3-a1ed9995d49f.png" group-title="Música",Top TV
 https://isaocorp.cloudecast.com/toptv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="uma-tv" tvg-name="UMA TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/eb616100-9428-4d6a-a203-6b7ff7cf67e5.png" group-title="Música",UMA TV
@@ -259,18 +263,26 @@ https://video11.logicahost.com.br/tvsonora/tvsonora/playlist.m3u8
 https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
 #EXTINF:-1 tvg-id="dcteenwebtv" tvg-name="DCteenwebtv" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/0933ab16-98d6-4619-a459-834314e30a43.webp" group-title="Séries",DCteenwebtv
 https://stmv2.srvif.com/itako/itako/playlist.m3u8
+#EXTINF:-1 tvg-id="tlnovelas-latin-america" tvg-name="Tlnovelas Latin America" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cd0e85f6-2900-4592-a2e1-fcedf1dbdf4d.png" group-title="Séries",Tlnovelas Latin America
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-id="maisum" tvg-name="+MaisUm" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/69f45c3a-c243-44b1-87de-352ec5f8674f.png" group-title="Variedades",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cbee899a-25dc-42e3-b50c-60fc86687e5a.webp" group-title="Variedades",Adesso TV
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="alpha-channel" tvg-name="Alpha Channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c9720bbe-3dba-4651-9c94-9055100ec7e9.webp" group-title="Variedades",Alpha Channel
 https://isaocorp.cloudecast.com/alphachannel/index.m3u8
+#EXTINF:-1 tvg-id="azteca-internacional" tvg-name="Azteca Internacional" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/082a1ab5-a899-4fff-922d-bf73ddf46b5a.png" group-title="Variedades",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
+#EXTINF:-1 tvg-id="azteca-uno" tvg-name="Azteca Uno" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3bf5d104-5382-493f-8f0d-12a0cc968563.png" group-title="Variedades",Azteca Uno
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a5a24c36-afd0-4f16-a0c6-3fb57062cd59.png" group-title="Variedades",Band
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTU0MDA2NiwibmJmIjoxNzk1NTQwMDY2LCJleHAiOjE3OTgxMzIwNjYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.S81YovxWf97ldFHK2HGU_hf5a37lXjBrPpcOShywnes&uid=a2814816-257a-4857-b465-372de3061b5b
 #EXTINF:-1 tvg-id="bem-tv" tvg-name="Bem+ TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ee68bf4e-af00-4515-9b5e-9b0a76b91310.png" group-title="Variedades",Bem+ TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="iju-play" tvg-name="IJUÍ PLAY" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1645b1a8-86e6-4dac-86d1-80cc6112a871.webp" group-title="Variedades",IJUÍ PLAY
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
+#EXTINF:-1 tvg-id="imagen-tv" tvg-name="Imagen TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/306b881d-162b-464d-adf4-306858c9e286.png" group-title="Variedades",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/dbfade5a-4d45-42fe-ae8f-727ae30ac514.png" group-title="Variedades",Ldnews TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
 #EXTINF:-1 tvg-id="mverso-televis-o" tvg-name="MVERSO TELEVISÃO" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e5d00b1e-4787-48d4-8b86-e9dd05a0aa52.webp" group-title="Variedades",MVERSO TELEVISÃO
@@ -279,6 +291,8 @@ https://stv1.voxbr.com.br/gustavo10575/gustavo10575/playlist.m3u8
 https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8
 #EXTINF:-1 tvg-id="play-tv" tvg-name="Play TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/7cdc0a01-dfb9-45fd-b37e-fc01ac2deb78.png" group-title="Variedades",Play TV
 https://isaocorp.cloudecast.com/playtv/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="porto-canal" tvg-name="Porto Canal" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/46a45586-6545-48c9-92db-54baddb44765.png" group-title="Variedades",Porto Canal
+https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-spi" tvg-name="Rede SPi" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/b99c872a-95cb-4648-9fd2-8004e90e1a16.webp" group-title="Variedades",Rede SPi
 https://video11.logicahost.com.br/redespi/redespi/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-vivax-tv" tvg-name="Rede Vivax TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3a7b9d68-038a-4ced-9d8e-8edb1b3a71c1.webp" group-title="Variedades",Rede Vivax TV
@@ -287,6 +301,8 @@ https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8
 https://stream.esemrede.com.br/live/redetves.m3u8
 #EXTINF:-1 tvg-id="redetv-paran" tvg-name="RedeTV Paraná" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/10f9aac6-dfcd-4181-9d4b-619cab6ee374.webp" group-title="Variedades",RedeTV Paraná
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
+#EXTINF:-1 tvg-id="rtp-mundo" tvg-name="RTP Mundo" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/f056e9a0-77aa-4bc8-9e18-40e68c3b7c85.png" group-title="Variedades",RTP Mundo
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="rtp1" tvg-name="RTP1" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/19cc299f-a356-4d66-ae7e-28da401f4ac9.webp" group-title="Variedades",RTP1
 https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="sbc" tvg-name="SBC" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c23657e3-6f7f-42bd-9430-332ed07d2353.png" group-title="Variedades",SBC
