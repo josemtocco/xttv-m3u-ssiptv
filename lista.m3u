@@ -169,8 +169,6 @@ https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
 https://aovivo.maissbt.com/channel_720.m3u8
 #EXTINF:-1 tvg-id="tvi-portugal" tvg-name="TVI Portugal" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1753452661072-latest.webp" group-title="Novelas",TVI Portugal
 https://bcknd.xttv.com.br/functions/v1/live/tvi.m3u8
-#EXTINF:-1 tvg-id="tvi-portugal" tvg-name="TVI Portugal" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1753452661072-latest.webp" group-title="Novelas",TVI Portugal
-https://raw.githubusercontent.com/LITUATUI/M3UPT/main/M3U/TVI.m3u8
 #EXTINF:-1 tvg-id="jovem-pan-bh-99-1-fm" tvg-name="Jovem Pan BH - 99,1 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/4da53f4b-ac0f-42a9-9803-effe72c66466.png" group-title="Pop",Jovem Pan BH - 99,1 FM
 https://8062.brasilstream.com.br//stream?origem=xttv.com.br
 #EXTINF:-1 tvg-id="yeeaah-fm" tvg-name="YEEAAH FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/58de627c-0e69-4278-98c3-68765b43ece5.png" group-title="Pop",YEEAAH FM
@@ -261,8 +259,6 @@ https://video11.logicahost.com.br/tvsonora/tvsonora/playlist.m3u8
 https://srv3.zcast.com.br/canals7144/canals7144/playlist.m3u8
 #EXTINF:-1 tvg-id="dcteenwebtv" tvg-name="DCteenwebtv" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/0933ab16-98d6-4619-a459-834314e30a43.webp" group-title="Séries",DCteenwebtv
 https://stmv2.srvif.com/itako/itako/playlist.m3u8
-#EXTINF:-1 tvg-id="rede-classico" tvg-name="Rede Classico" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/727dc176-ebd6-4b81-8dbd-833d2a68f632.png" group-title="Séries",Rede Classico
-https://183.giatvcdn.com/ssh101/ssh101/redeclassico/playlist.m3u8
 #EXTINF:-1 tvg-id="maisum" tvg-name="+MaisUm" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/69f45c3a-c243-44b1-87de-352ec5f8674f.png" group-title="Variedades",+MaisUm
 https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="adesso-tv" tvg-name="Adesso TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cbee899a-25dc-42e3-b50c-60fc86687e5a.webp" group-title="Variedades",Adesso TV
@@ -273,8 +269,6 @@ https://isaocorp.cloudecast.com/alphachannel/index.m3u8
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTU0MDA2NiwibmJmIjoxNzk1NTQwMDY2LCJleHAiOjE3OTgxMzIwNjYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.S81YovxWf97ldFHK2HGU_hf5a37lXjBrPpcOShywnes&uid=a2814816-257a-4857-b465-372de3061b5b
 #EXTINF:-1 tvg-id="bem-tv" tvg-name="Bem+ TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ee68bf4e-af00-4515-9b5e-9b0a76b91310.png" group-title="Variedades",Bem+ TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
-#EXTINF:-1 tvg-id="golmaxx-tv" tvg-name="GolMaxx tv" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a61200d0-564f-4efd-a800-41ada1c426c6.webp" group-title="Variedades",GolMaxx tv
-https://stmv3.srvsh.com.br/danielsantos1104/danielsantos1104/chunklist_w1109261639.m3u8
 #EXTINF:-1 tvg-id="iju-play" tvg-name="IJUÍ PLAY" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1645b1a8-86e6-4dac-86d1-80cc6112a871.webp" group-title="Variedades",IJUÍ PLAY
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/dbfade5a-4d45-42fe-ae8f-727ae30ac514.png" group-title="Variedades",Ldnews TV
