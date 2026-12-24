@@ -65,6 +65,8 @@ https://video05.logicahost.com.br/cinecatastrofe/cinecatastrofe/playlist.m3u8
 https://painel.cineplaytv.help/live/live.m3u8
 #EXTINF:-1 tvg-id="j-viu-tv" tvg-name="Já Viu TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3e4c6492-9643-47d7-b03a-176e18c40e72.png" group-title="Filmes",Já Viu TV
 https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
+#EXTINF:-1 tvg-id="l-ke" tvg-name="L!ke" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/728eaea2-723b-4d23-b63f-50e3ef99d956.png" group-title="Filmes",L!ke
+https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-id="mega-one-tv" tvg-name="MEGA ONE TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/88bb07ee-edc4-4f09-9376-bf9d16a09eab.png" group-title="Filmes",MEGA ONE TV
 https://stmv6.voxtvhd.com.br/megaonetv/megaonetv/playlist.m3u8
 #EXTINF:-1 tvg-id="miami-vice-e-convidados" tvg-name="Miami Vice e Convidados" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/cd36a21b-27cf-4f76-bfab-7b6641bd849d.webp" group-title="Filmes",Miami Vice e Convidados
@@ -87,6 +89,8 @@ https://painel.sintonizar.tv.br/stream/rdcaxias?xttv.com.br
 https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
 #EXTINF:-1 tvg-id="yeeaah-2" tvg-name="YEEAAH 2" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/034d8fae-7ff6-4054-86d1-64d19635314c.png" group-title="Games",YEEAAH 2
 https://srv3.zcast.com.br/yeeaahdois/yeeaahdois/playlist.m3u8
+#EXTINF:-1 tvg-id="canal-gov" tvg-name="Canal Gov" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/9d0cccf9-22e6-4b39-a3a1-78499eff8a11.png" group-title="Governamental",Canal Gov
+https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="tv-c-mara" tvg-name="TV Câmara" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e3e0ac86-8f91-411c-995a-ccf35a5a5fd9.webp" group-title="Governamental",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-id="distrito-comedia" tvg-name="Distrito Comedia" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/33a46e44-ed86-4ef7-8d2b-e74d5e3c8f64.png" group-title="Humor",Distrito Comedia
@@ -245,8 +249,12 @@ https://cdn.live.br1.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 https://stmv2.samcast.com.br/sandro9822/sandro9822/playlist.m3u8
 #EXTINF:-1 tvg-id="tvci" tvg-name="TVCI" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1aa1cfbe-3b25-4a1d-9f8d-8fe0dc785178.png" group-title="Regional",TVCI
 https://cpbr.appflux.com.br:2000/hls/tvcilive/tvcilive.m3u8
+#EXTINF:-1 tvg-id="fonte-tv" tvg-name="Fonte TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c4002afe-034e-40fa-ab87-ef2570592195.png" group-title="Religioso",Fonte TV
+https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
 #EXTINF:-1 tvg-id="minist-rio-infantil-tv" tvg-name="Ministério Infantil TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/02decbf6-d666-409e-87c2-725ed7f447c5.png" group-title="Religioso",Ministério Infantil TV
 https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
+#EXTINF:-1 tvg-id="rede-gospel" tvg-name="Rede Gospel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/62c637a8-b494-4e4c-92ca-3c450a47524e.png" group-title="Religioso",Rede Gospel
+https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
 #EXTINF:-1 tvg-id="r-dio-evangelizar-99-5-fm" tvg-name="Rádio Evangelizar - 99,5 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/f309950a-5dc8-4a24-9cc4-1148fc03bd57.png" group-title="Religioso",Rádio Evangelizar - 99,5 FM
 https://8239.brasilstream.com.br/stream?origem=site
 #EXTINF:-1 tvg-id="tv-aparecida" tvg-name="TV Aparecida" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1752294606276-Logotipo_da_TV_Aparecida.webp" group-title="Religioso",TV Aparecida
@@ -271,6 +279,8 @@ https://stream.ichibansys.com:3230/hybrid/play.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="alpha-channel" tvg-name="Alpha Channel" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/c9720bbe-3dba-4651-9c94-9055100ec7e9.webp" group-title="Variedades",Alpha Channel
 https://isaocorp.cloudecast.com/alphachannel/index.m3u8
+#EXTINF:-1 tvg-id="amazon-sat" tvg-name="Amazon Sat" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/67aa4881-1847-4ec2-9877-0717fd421ae9.png" group-title="Variedades",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="azteca-internacional" tvg-name="Azteca Internacional" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/082a1ab5-a899-4fff-922d-bf73ddf46b5a.png" group-title="Variedades",Azteca Internacional
 https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="azteca-uno" tvg-name="Azteca Uno" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3bf5d104-5382-493f-8f0d-12a0cc968563.png" group-title="Variedades",Azteca Uno
@@ -279,6 +289,8 @@ https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTU0MDA2NiwibmJmIjoxNzk1NTQwMDY2LCJleHAiOjE3OTgxMzIwNjYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.S81YovxWf97ldFHK2HGU_hf5a37lXjBrPpcOShywnes&uid=a2814816-257a-4857-b465-372de3061b5b
 #EXTINF:-1 tvg-id="bem-tv" tvg-name="Bem+ TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ee68bf4e-af00-4515-9b5e-9b0a76b91310.png" group-title="Variedades",Bem+ TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="com-brasil" tvg-name="COM Brasil" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/695a9e04-0488-4416-805c-be586e25a8e1.png" group-title="Variedades",COM Brasil
+https://br5093.streamingdevideo.com.br/abc/abc/playlist.m3u8
 #EXTINF:-1 tvg-id="iju-play" tvg-name="IJUÍ PLAY" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/1645b1a8-86e6-4dac-86d1-80cc6112a871.webp" group-title="Variedades",IJUÍ PLAY
 https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
 #EXTINF:-1 tvg-id="imagen-tv" tvg-name="Imagen TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/306b881d-162b-464d-adf4-306858c9e286.png" group-title="Variedades",Imagen TV
