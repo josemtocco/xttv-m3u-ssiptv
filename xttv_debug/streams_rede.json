@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://aovivo.maissbt.com/channel_720.m3u8",
-    "status": 403,
+    "url": "https://video11.logicahost.com.br/xtremetv/xtremetv/playlist.m3u8",
+    "status": 200,
     "type": "response",
-    "content_type": "text/html"
+    "content_type": "application/vnd.apple.mpegurl"
   }
 ]
