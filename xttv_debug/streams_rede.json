@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://183.giatvcdn.com/ssh101/ssh101/tvnilcera/playlist.m3u8",
-    "status": 200,
+    "url": "https://aovivo.maissbt.com/channel_720.m3u8",
+    "status": 403,
     "type": "response",
-    "content_type": "application/vnd.apple.mpegurl"
+    "content_type": "text/html"
   }
 ]
