@@ -286,6 +286,8 @@ https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="azteca-uno" tvg-name="Azteca Uno" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/3bf5d104-5382-493f-8f0d-12a0cc968563.png" group-title="Variedades",Azteca Uno
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a5a24c36-afd0-4f16-a0c6-3fb57062cd59.png" group-title="Variedades",Band
+https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODE1Mzc0OSwibmJmIjoxNzk4MTUzNzQ5LCJleHAiOjE4MDA3NDU3NDksInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.0LBcWkHNu5NvspYMk1MxfXPQHSkb68TKg7AScYFNmXo&uid=a2814816-257a-4857-b465-372de3061b5b
+#EXTINF:-1 tvg-id="band" tvg-name="Band" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a5a24c36-afd0-4f16-a0c6-3fb57062cd59.png" group-title="Variedades",Band
 https://hqf6tcxuhk.singularcdn.net.br/live/019a797e-eeb8-7eda-9518-132403ccb160/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5NTU0MDA2NiwibmJmIjoxNzk1NTQwMDY2LCJleHAiOjE3OTgxMzIwNjYsInVyaV9zdWIiOiIvMDE5YTc5N2UtZWViOC03ZWRhLTk1MTgtMTMyNDAzY2NiMTYwLyIsInVpZCI6ImEyODE0ODE2LTI1N2EtNDg1Ny1iNDY1LTM3MmRlMzA2MWI1YiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.S81YovxWf97ldFHK2HGU_hf5a37lXjBrPpcOShywnes&uid=a2814816-257a-4857-b465-372de3061b5b
 #EXTINF:-1 tvg-id="bem-tv" tvg-name="Bem+ TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/ee68bf4e-af00-4515-9b5e-9b0a76b91310.png" group-title="Variedades",Bem+ TV
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
@@ -297,6 +299,8 @@ https://video04.logicahost.com.br/schamlztv/schamlztv/playlist.m3u8
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 #EXTINF:-1 tvg-id="ldnews-tv" tvg-name="Ldnews TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/dbfade5a-4d45-42fe-ae8f-727ae30ac514.png" group-title="Variedades",Ldnews TV
 https://stmv3.voxtvhd.com.br/leandroenzo/leandroenzo/playlist.m3u8
+#EXTINF:-1 tvg-id="mania-tv" tvg-name="Mania TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5123347c-aa07-4508-a55e-8276dedd8dfc.png" group-title="Variedades",Mania TV
+https://stream.ichibansys.com:3230/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="mverso-televis-o" tvg-name="MVERSO TELEVISÃO" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e5d00b1e-4787-48d4-8b86-e9dd05a0aa52.webp" group-title="Variedades",MVERSO TELEVISÃO
 https://stv1.voxbr.com.br/gustavo10575/gustavo10575/playlist.m3u8
 #EXTINF:-1 tvg-id="nbx-tv" tvg-name="NBX TV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/5eecbc00-6103-4063-beb1-42163f35860e.png" group-title="Variedades",NBX TV
