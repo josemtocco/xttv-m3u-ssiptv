@@ -357,7 +357,7 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
 #EXTINF:-1 tvg-id="cbtv" tvg-name="CBTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/6546166a-f9b6-4b58-bb4f-af01675667b7.png" group-title="WebTV",CBTV
 https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
-#EXTINF:-1 tvg-id="f-kids" tvg-name="F.Kids" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/e1633064-f69a-4683-9b67-595c2cc5d468.webp" group-title="WebTV",F.Kids
+#EXTINF:-1 tvg-id="f-kids" tvg-name="F.Kids" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/8296887a-c6d6-4779-9632-64529e678211.png" group-title="WebTV",F.Kids
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8
 #EXTINF:-1 tvg-id="geekdot" tvg-name="Geekdot" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/9de779d8-14c7-4419-8791-8a7ad4da690d.png" group-title="WebTV",Geekdot
 https://stream.ichibansys.com:3764/hybrid/play.m3u8
