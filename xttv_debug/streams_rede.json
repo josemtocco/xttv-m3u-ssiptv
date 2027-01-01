@@ -1,8 +1,8 @@
 [
   {
-    "url": "https://aovivo.maissbt.com/channel_720.m3u8",
-    "status": 403,
+    "url": "https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8",
+    "status": 200,
     "type": "response",
-    "content_type": "text/html"
+    "content_type": "application/vnd.apple.mpegurl"
   }
 ]
