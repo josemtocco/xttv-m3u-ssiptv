@@ -107,7 +107,7 @@ https://stm28.xcast.com.br:11582/stream?xttv.com.br
 https://painel.sintonizar.tv.br/stream/sociedadeaudio/stream
 #EXTINF:-1 tvg-id="canal-start" tvg-name="Canal START" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/a3cd1659-7cc4-4dc6-ad3c-53cb5bc9fe68.png" group-title="Jovem",Canal START
 https://srv5.zcast.com.br/canalstart/canalstart/playlist.m3u8
-#EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/92211fba-e7f8-499c-9b06-32639f673e36.webp" group-title="Jovem",Nick WebTV
+#EXTINF:-1 tvg-id="nick-webtv" tvg-name="Nick WebTV" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/2b20cf81-5ed3-4a8b-a476-db98168b4348.png" group-title="Jovem",Nick WebTV
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 #EXTINF:-1 tvg-id="rede-98-98-3-fm" tvg-name="Rede 98 - 98,3 FM" tvg-logo="https://bcknd.xttv.com.br/storage/v1/object/public/station_logos/public/103f597f-0ed1-4435-9a6a-d8e41b489acf.png" group-title="Jovem",Rede 98 - 98,3 FM
 https://9554.brasilstream.com.br/stream?nocache=1751553969970
